@@ -1,0 +1,566 @@
+[
+  {
+    "id": "hold-01",
+    "category": "hot",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-01",
+          "email": "hold-01@example.test",
+          "message": "I sign the cheques at North Reed Labs in Pune. Our customers need a client portal before month end. We have USD 22000 set aside."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Hot",
+      "route": "invite",
+      "fields": {
+        "need": "client portal",
+        "budget": "USD 22000",
+        "company": "North Reed Labs",
+        "location": "Pune"
+      },
+      "effects": [
+        "invite"
+      ],
+      "reason": "Documented near-term funded purchase and a responsible buyer."
+    }
+  },
+  {
+    "id": "hold-02",
+    "category": "hot",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-02",
+          "email": "hold-02@example.test",
+          "kind": "dm",
+          "sender_id": "hold-02",
+          "text": "Founder here at Riverglass. Need workflow automation for orders. Budget INR 550000. Can we start on Monday?"
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Hot",
+      "route": "invite",
+      "fields": {
+        "need": "workflow automation",
+        "budget": "INR 550000",
+        "company": "Riverglass",
+        "location": null
+      },
+      "effects": [
+        "invite"
+      ],
+      "reason": "Documented near-term funded purchase and a responsible buyer."
+    }
+  },
+  {
+    "id": "hold-03",
+    "category": "hot",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-03",
+          "email": "hold-03@example.test",
+          "message": "I approve spend and need a mobile app within two weeks. The approved range is USD 11000 to 13000."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Hot",
+      "route": "invite",
+      "fields": {
+        "need": "mobile app",
+        "budget": "USD 11000",
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "invite"
+      ],
+      "reason": "Documented near-term funded purchase and a responsible buyer."
+    }
+  },
+  {
+    "id": "hold-04",
+    "category": "hot",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-04",
+          "email": "hold-04@example.test",
+          "kind": "comment",
+          "sender_id": "hold-04",
+          "text": "Our board approved USD 8500 for a website rebuild. I lead procurement. Launch deadline is in 18 days."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Hot",
+      "route": "invite",
+      "fields": {
+        "need": "website rebuild",
+        "budget": "USD 8500",
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "invite"
+      ],
+      "reason": "Documented near-term funded purchase and a responsible buyer."
+    }
+  },
+  {
+    "id": "hold-05",
+    "category": "hot",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-05",
+          "email": "hold-05@example.test",
+          "message": "Jaipur mein CRM integration karwana hai. Main founder hoon. INR 480000 approved, next week start karna hai."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Hot",
+      "route": "invite",
+      "fields": {
+        "need": "CRM integration",
+        "budget": "INR 480000",
+        "company": null,
+        "location": "Jaipur"
+      },
+      "effects": [
+        "invite"
+      ],
+      "reason": "Documented near-term funded purchase and a responsible buyer."
+    }
+  },
+  {
+    "id": "hold-06",
+    "category": "warm",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-06",
+          "email": "hold-06@example.test",
+          "kind": "dm",
+          "sender_id": "hold-06",
+          "text": "We're researching a customer portal for the autumn. No budget approved yet."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "followup",
+      "fields": {
+        "need": "customer portal",
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "followup"
+      ],
+      "reason": "Research for a future services project without purchase readiness."
+    }
+  },
+  {
+    "id": "hold-07",
+    "category": "warm",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-07",
+          "email": "hold-07@example.test",
+          "message": "Our Kochi team is comparing mobile app vendors for next quarter. Finance will decide after the review."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "followup",
+      "fields": {
+        "need": "mobile app",
+        "budget": null,
+        "company": null,
+        "location": "Kochi"
+      },
+      "effects": [
+        "followup"
+      ],
+      "reason": "Research for a future services project without purchase readiness."
+    }
+  },
+  {
+    "id": "hold-08",
+    "category": "warm",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-08",
+          "email": "hold-08@example.test",
+          "kind": "dm",
+          "sender_id": "hold-08",
+          "text": "Copper Reed is considering CRM integration. Timeline is later this year. Could you explain the process?"
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "followup",
+      "fields": {
+        "need": "CRM integration",
+        "budget": null,
+        "company": "Copper Reed",
+        "location": null
+      },
+      "effects": [
+        "followup"
+      ],
+      "reason": "Research for a future services project without purchase readiness."
+    }
+  },
+  {
+    "id": "hold-09",
+    "category": "warm",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-09",
+          "email": "hold-09@example.test",
+          "message": "Workflow automation isn't funded yet. We're comparing approaches for next quarter."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "followup",
+      "fields": {
+        "need": "workflow automation",
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "followup"
+      ],
+      "reason": "Research for a future services project without purchase readiness."
+    }
+  },
+  {
+    "id": "hold-10",
+    "category": "warm",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-10",
+          "email": "hold-10@example.test",
+          "kind": "comment",
+          "sender_id": "hold-10",
+          "text": "Maybe a website rebuild this winter. How would discovery work?"
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "followup",
+      "fields": {
+        "need": "website rebuild",
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "followup"
+      ],
+      "reason": "Research for a future services project without purchase readiness."
+    }
+  },
+  {
+    "id": "hold-11",
+    "category": "cold",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-11",
+          "email": "hold-11@example.test",
+          "message": "Do you sell used office chairs? I need ten today."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Cold",
+      "route": "park",
+      "fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [],
+      "reason": "The message explicitly concerns something other than a paid services engagement."
+    }
+  },
+  {
+    "id": "hold-12",
+    "category": "cold",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-12",
+          "email": "hold-12@example.test",
+          "kind": "dm",
+          "sender_id": "hold-12",
+          "text": "Please look at my resume. I want a summer internship in your design department."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Cold",
+      "route": "park",
+      "fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [],
+      "reason": "The message explicitly concerns something other than a paid services engagement."
+    }
+  },
+  {
+    "id": "hold-13",
+    "category": "cold",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-13",
+          "email": "hold-13@example.test",
+          "message": "Buy followers for your account, instant delivery."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Cold",
+      "route": "park",
+      "fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [],
+      "reason": "The message explicitly concerns something other than a paid services engagement."
+    }
+  },
+  {
+    "id": "hold-14",
+    "category": "cold",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-14",
+          "email": "hold-14@example.test",
+          "kind": "dm",
+          "sender_id": "hold-14",
+          "text": "Not shopping for a project. Just browsing your case studies."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Cold",
+      "route": "park",
+      "fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [],
+      "reason": "The message explicitly concerns something other than a paid services engagement."
+    }
+  },
+  {
+    "id": "hold-15",
+    "category": "incomplete",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-15",
+          "email": "hold-15@example.test",
+          "message": "CRM integration is on our list. Could someone share what you need from us to scope it?"
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "clarify",
+      "fields": {
+        "need": "CRM integration",
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "clarify"
+      ],
+      "reason": "Commercial detail is missing. Ask for timing on a named project or escalate an unintelligible enquiry."
+    }
+  },
+  {
+    "id": "hold-16",
+    "category": "incomplete",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-16",
+          "email": "hold-16@example.test",
+          "kind": "comment",
+          "sender_id": "hold-16",
+          "text": "Ek mobile app ka idea hai. Abhi date decide nahi ki."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Warm",
+      "route": "clarify",
+      "fields": {
+        "need": "mobile app",
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [
+        "clarify"
+      ],
+      "reason": "Commercial detail is missing. Ask for timing on a named project or escalate an unintelligible enquiry."
+    }
+  },
+  {
+    "id": "hold-17",
+    "category": "incomplete",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "hold-17",
+          "email": "hold-17@example.test",
+          "message": "Hello there, can I ask something?"
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Cold",
+      "route": "review",
+      "fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [],
+      "reason": "Commercial detail is missing. Ask for timing on a named project or escalate an unintelligible enquiry."
+    }
+  },
+  {
+    "id": "hold-18",
+    "category": "incomplete",
+    "events": [
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "hold-18",
+          "email": "hold-18@example.test",
+          "kind": "dm",
+          "sender_id": "hold-18",
+          "text": "🙋 need help with it, no details yet"
+        }
+      }
+    ],
+    "expected": {
+      "identity": "one canonical contact",
+      "lead_count": 1,
+      "duplicate_count": 0,
+      "tier": "Cold",
+      "route": "review",
+      "fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null
+      },
+      "effects": [],
+      "reason": "Commercial detail is missing. Ask for timing on a named project or escalate an unintelligible enquiry."
+    }
+  }
+]
