@@ -1,0 +1,192 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "enum": [
+            "relevance",
+            "intent",
+            "timing",
+            "authority",
+            "risk"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "excerpt": {
+          "title": "Excerpt",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field",
+        "excerpt"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "need": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Need"
+    },
+    "budget": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Budget"
+    },
+    "timeline": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Timeline"
+    },
+    "company": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Company"
+    },
+    "location": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Location"
+    },
+    "contact": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Contact"
+    },
+    "relevance": {
+      "enum": [
+        "fit",
+        "outside",
+        "unknown"
+      ],
+      "title": "Relevance",
+      "type": "string"
+    },
+    "intent": {
+      "enum": [
+        "buy",
+        "explore",
+        "unknown"
+      ],
+      "title": "Intent",
+      "type": "string"
+    },
+    "timing": {
+      "enum": [
+        "soon",
+        "later",
+        "unknown"
+      ],
+      "title": "Timing",
+      "type": "string"
+    },
+    "authority": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "title": "Authority",
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "none",
+        "sensitive",
+        "human",
+        "optout",
+        "manipulation"
+      ],
+      "title": "Risk",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "missing": {
+      "items": {
+        "enum": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "type": "string"
+      },
+      "title": "Missing",
+      "type": "array"
+    },
+    "questions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Questions",
+      "type": "array"
+    }
+  },
+  "required": [
+    "need",
+    "budget",
+    "timeline",
+    "company",
+    "location",
+    "contact",
+    "relevance",
+    "intent",
+    "timing",
+    "authority",
+    "risk",
+    "evidence",
+    "missing",
+    "questions"
+  ],
+  "title": "Qualification",
+  "type": "object"
+}
