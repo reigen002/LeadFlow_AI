@@ -11,9 +11,11 @@ def main():
     while True:
         try:
             if not flow.tick():
-                time.sleep(.5)
+                time.sleep(0.5)
         except OperationalError:
-            logging.error(json.dumps({"event":"crm_unavailable","recovery":"lease_retry"}))
+            logging.error(
+                json.dumps({"event": "crm_unavailable", "recovery": "lease_retry"})
+            )
             time.sleep(2)
 
 

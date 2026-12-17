@@ -1,10 +1,19 @@
-from datetime import datetime
 import re
 from typing import Annotated, Literal
-from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, StringConstraints, field_validator
+from pydantic import (
+    AwareDatetime,
+    BaseModel,
+    ConfigDict,
+    StringConstraints,
+    field_validator,
+)
 
-Identifier = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
-Message = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=6000)]
+Identifier = Annotated[
+    str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)
+]
+Message = Annotated[
+    str, StringConstraints(strip_whitespace=True, min_length=1, max_length=6000)
+]
 
 
 class Common(BaseModel):
@@ -25,7 +34,9 @@ class Common(BaseModel):
     @field_validator("email")
     @classmethod
     def address(cls, v):
-        if v is not None and (len(v) > 254 or not re.fullmatch(r"[^@\s]+@[^@\s.]+(?:\.[^@\s.]+)+", v)):
+        if v is not None and (
+            len(v) > 254 or not re.fullmatch(r"[^@\s]+@[^@\s.]+(?:\.[^@\s.]+)+", v)
+        ):
             raise ValueError("Expected a valid email address")
         return v.lower() if v else None
 
@@ -57,7 +68,11 @@ class Instagram(Common):
 def canonical(form: Website | Instagram):
     data = form.model_dump(mode="json", exclude_none=True)
     if isinstance(form, Instagram):
-        data.update(source="instagram", external_identity=data.pop("sender_id"), message=data.pop("text"))
+        data.update(
+            source="instagram",
+            external_identity=data.pop("sender_id"),
+            message=data.pop("text"),
+        )
     else:
         data.update(source="website", external_identity=data.pop("visitor_id", None))
     return data

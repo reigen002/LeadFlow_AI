@@ -22,11 +22,22 @@ class Settings:
     warm: int = int(os.getenv("WARM_THRESHOLD", "38"))
     days: int = int(os.getenv("CALENDAR_DAYS", "3"))
     local_url: str = os.getenv("LOCAL_LLM_URL", "http://127.0.0.1:8091/v1")
+    local_model: str = os.getenv("LOCAL_MODEL_ID", "leadflow-local")
+    local_label: str = os.getenv(
+        "LOCAL_MODEL_LABEL", os.getenv("LOCAL_MODEL_ID", "leadflow-local")
+    )
 
     def __post_init__(self):
-        if self.provider not in {"mock", "openai", "local"} or self.prompt not in {"v1", "v2"}:
+        if self.provider not in {"mock", "openai", "local"} or self.prompt not in {
+            "v1",
+            "v2",
+        }:
             raise ValueError("Unknown provider or prompt")
-        if not 0 < self.warm < self.hot <= 100 or min(self.cap, self.followup) < 0 or min(self.days, self.clarify) < 1:
+        if (
+            not 0 < self.warm < self.hot <= 100
+            or min(self.cap, self.followup) < 0
+            or min(self.days, self.clarify) < 1
+        ):
             raise ValueError("Invalid thresholds or schedule")
         if self.provider == "openai" and not self.key:
             raise ValueError("Set OPENAI_API_KEY before selecting OpenAI")

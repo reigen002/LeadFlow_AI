@@ -29,10 +29,19 @@ class Database:
     def __init__(self, url):
         self.url = url
         path = make_url(url)
-        if path.drivername != "sqlite" or not path.database or path.database == ":memory:":
+        if (
+            path.drivername != "sqlite"
+            or not path.database
+            or path.database == ":memory:"
+        ):
             raise ValueError("Use a file-backed SQLite URL")
         Path(path.database).parent.mkdir(parents=True, exist_ok=True)
-        self.engine = create_engine(url, connect_args={"timeout": 3, "check_same_thread": False}, hide_parameters=True)
+        self.engine = create_engine(
+            url,
+            connect_args={"timeout": 3, "check_same_thread": False},
+            hide_parameters=True,
+        )
+
         @event.listens_for(self.engine, "connect")
         def foreign_keys(conn, _):
             conn.execute("PRAGMA foreign_keys=ON")
@@ -54,6 +63,9 @@ class Database:
                     conn.exec_driver_sql("BEGIN IMMEDIATE")
                     return work(Store(conn))
             except OperationalError as exc:
-                if attempt == 2 or not any(word in str(exc.orig).lower() for word in ("locked", "busy", "temporar")):
+                if attempt == 2 or not any(
+                    word in str(exc.orig).lower()
+                    for word in ("locked", "busy", "temporar")
+                ):
                     raise
                 time.sleep(random.uniform(0.015, 0.04) * 2**attempt)
