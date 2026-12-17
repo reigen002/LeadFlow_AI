@@ -1,0 +1,1 @@
+Labels were frozen before implementing the extractor or rubric. Each record carries expected workflow outcomes and independently specified field targets. Fields omitted from a target are unlabelled. Gold need strings are evidence spans. Preserve the original file during error analysis.
