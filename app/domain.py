@@ -1,5 +1,5 @@
 import re
-from app.qualification import Qualification, SERVICES
+from app.qualification import Qualification, SERVICES, OUTSIDE
 
 ROUTE_STATE = {"invite":"BOOKING_IN_PROGRESS","booked":"MEETING_BOOKED","followup":"FOLLOW_UP_SENT",
                "clarify":"AWAITING_CLARIFICATION","park":"PARKED","review":"HANDED_OVER","optout":"OPTED_OUT"}
@@ -71,3 +71,24 @@ def route(q, decision, contact, expired=False, clarified=False):
 
 def service_name(need):
     return next((label for label, pattern in SERVICES.items() if need and re.search(pattern,need,re.I)), "technology project")
+
+
+def enforce_outreach_constraints(q, decision, action, message, settings):
+    """A model cannot authorize contact on an explicit disinterest or non-service request."""
+    if action=="optout" or q.risk!="none":
+        return action
+    outside = re.search(OUTSIDE,message,re.I)
+    if outside:
+        mixed = any(re.search(pattern,message,re.I) for pattern in SERVICES.values())
+        if mixed:
+            decision["reason"] += ". Mixed service and out-of-scope signals require review."
+            return "review"
+        decision["score"] = min(decision["score"],settings.warm-1)
+        decision["tier"] = "Cold"
+        decision["negative"] = ["explicit disinterest or out-of-scope enquiry"]
+        decision["reason"] = "Explicit disinterest or out-of-scope enquiry caps the score."
+        return "park"
+    if action in {"invite","followup"} and all(service_name(span)=="technology project" for span in (q.need,message)):
+        decision["reason"] += ". Service could not be verified against the supported catalogue."
+        return "review"
+    return action

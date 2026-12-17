@@ -149,8 +149,9 @@ class StructuredChat:
             prompt += "\nThe previous attempt failed validation. " + repair + ". Use unknown or null if unsupported."
         schema = Qualification.model_json_schema()
         if local:
-            # llama.cpp constrains decoding but the model also needs the field definitions.
-            prompt += "\nOutput schema: " + json.dumps(schema, separators=(",", ":"))
+            from app.local_schema import grammar, LOCAL_INSTRUCTION
+            schema = grammar(source)
+            prompt += LOCAL_INSTRUCTION
         body = {"model":model, "temperature":0, "max_tokens":850,
                 "messages":[{"role":"system","content":prompt},{"role":"user","content":source}],
                 "response_format":{"type":"json_schema","json_schema":{"name":"qualification","strict":True,"schema":schema}}}
@@ -165,7 +166,14 @@ class StructuredChat:
         message = data["choices"][0]["message"]
         if message.get("refusal"):
             raise PermanentError("provider_refusal")
-        return Answer(message.get("content") or "", data["model"], data.get("usage"))
+        raw = message.get("content") or ""
+        if local:
+            from app.local_schema import canonical_output
+            try:
+                raw = canonical_output(raw)
+            except (KeyError, ValueError, TypeError):
+                raw = "{}"  # Preserve usage and enter the common bounded repair policy.
+        return Answer(raw, data["model"], data.get("usage"))
 
 
 def qualify(extractor, source, record):

@@ -27,6 +27,8 @@ def booking_reply(tx, rec, text, correlation, now, settings, enqueue):
     confirm = text.strip().casefold()=="confirm"
     booked = tx.one("SELECT slot FROM bookings WHERE lead=?",lead)
     if booked and (choice or confirm):
+        if not tx.one("SELECT id FROM outbox WHERE lead=? AND kind='confirmation' AND status='sent'",lead):
+            enqueue("confirmation",f"Simulated Google Meet consultation booked for {booked['slot']}.")
         return True
     if rec["status"]!="BOOKING_IN_PROGRESS" or not (choice or confirm):
         return False

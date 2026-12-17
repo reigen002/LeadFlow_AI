@@ -1,0 +1,29 @@
+x-service: &service
+  image: leadflow-local
+  pull_policy: never
+  env_file: .env
+  environment:
+    DATABASE_URL: sqlite:////srv/data/leadflow.db
+  volumes:
+    - crm:/srv/data
+    - ./evaluation/reports:/srv/evaluation/reports:ro
+services:
+  migrate:
+    <<: *service
+    build: .
+    command: ["alembic", "upgrade", "head"]
+  api:
+    <<: *service
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+  worker:
+    <<: *service
+    command: ["python", "-m", "app.worker"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+volumes:
+  crm:

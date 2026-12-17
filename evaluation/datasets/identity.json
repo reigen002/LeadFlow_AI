@@ -1,0 +1,47 @@
+[
+  {
+    "id": "identity-conflict",
+    "category": "identity",
+    "events": [
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "vendor-1",
+          "name": "Sam",
+          "email": "amber@example.test",
+          "message": "I am seeking a job."
+        }
+      },
+      {
+        "source": "instagram",
+        "payload": {
+          "event_id": "vendor-2",
+          "kind": "dm",
+          "sender_id": "ember",
+          "name": "Sam",
+          "phone": "+12025550128",
+          "text": "I am looking for an internship."
+        }
+      },
+      {
+        "source": "website",
+        "payload": {
+          "event_id": "vendor-3",
+          "email": "amber@example.test",
+          "phone": "+12025550128",
+          "message": "Please combine the records."
+        }
+      }
+    ],
+    "expected": {
+      "identity": "Two previously separate identities plus a quarantined third lead",
+      "lead_count": 3,
+      "duplicate_count": 0,
+      "fields": {},
+      "tier": "Cold",
+      "route": "review",
+      "effects": [],
+      "reason": "The submitted keys point to different people. Hand the conflicting event to a human without merging either timeline."
+    }
+  }
+]

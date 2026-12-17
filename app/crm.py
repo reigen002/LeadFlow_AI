@@ -62,6 +62,10 @@ def ingest(tx, data, settings, now, fault):
     owners = {r["lead"] for key in keys if (r:=tx.one("SELECT lead FROM identities WHERE kind=? AND value=?",*key))}
     clash = len(owners)>1
     if len(owners)==1:
+        existing = next(iter(owners))
+        clash = any(tx.one("SELECT lead FROM identities WHERE lead=? AND kind=? AND value<>?",existing,kind,value)
+                    for kind,value in keys if kind in {"email","phone"})
+    if len(owners)==1 and not clash:
         lead = next(iter(owners))
     else:
         lead = tx.run("INSERT INTO leads(name,created,updated) VALUES(?,?,?)",data.get("name"),now,now).lastrowid

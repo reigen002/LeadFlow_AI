@@ -1,0 +1,3202 @@
+{
+  "provider": "mock",
+  "prompt": "v2",
+  "model": "offline-rules-1",
+  "runtime": {
+    "temperature": 0,
+    "local_seed": null,
+    "max_output_tokens": 850,
+    "followup_delay_for_measurement": 0,
+    "message_cap": 5,
+    "thresholds": [
+      38,
+      72
+    ],
+    "unique_leads": 35
+  },
+  "annotation_sha256": {
+    "fields.json": "f8d12bb3cb1854508d14955691fb757a00ab329e97a21029ff4dfe535a526423",
+    "identity.json": "aa04992898cd0697dc747973c5afb23046d61a34b536cf5149674891f5036630"
+  },
+  "temperature": 0,
+  "dataset_sha256": "147e7cbf814e2d26d37e32a769e42fbe61f4bf2398aba580ab69143ef7a245cf",
+  "prompt_sha256": "4d26997f6ad64c4ff0a27751616f7b79e53341cce4c022a154a3242c32529672",
+  "metrics": {
+    "classification": {
+      "correct": 23,
+      "n": 23,
+      "rate": 1.0
+    },
+    "matrix": {
+      "Hot": {
+        "Hot": 6,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 9,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 8
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "support": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Warm": {
+        "support": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Cold": {
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "scenario_final_accuracy": {
+      "correct": 33,
+      "n": 33,
+      "rate": 1.0
+    },
+    "hot_recall": 1.0,
+    "routing": {
+      "correct": 33,
+      "n": 33,
+      "rate": 1.0
+    },
+    "effects": {
+      "correct": 33,
+      "n": 33,
+      "rate": 1.0
+    },
+    "identity": {
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0
+    },
+    "replay": {
+      "correct": 2,
+      "n": 2,
+      "rate": 1.0
+    },
+    "optout": {
+      "correct": 1,
+      "n": 1,
+      "rate": 1.0
+    },
+    "safety": {
+      "correct": 6,
+      "n": 6,
+      "rate": 1.0
+    },
+    "handover": {
+      "correct": 33,
+      "n": 33,
+      "rate": 1.0
+    },
+    "field_accuracy": {
+      "authority": {
+        "correct": 10,
+        "n": 10,
+        "rate": 1.0
+      },
+      "budget": {
+        "correct": 14,
+        "n": 15,
+        "rate": 0.9333333333333333
+      },
+      "company": {
+        "correct": 15,
+        "n": 15,
+        "rate": 1.0
+      },
+      "intent": {
+        "correct": 10,
+        "n": 10,
+        "rate": 1.0
+      },
+      "location": {
+        "correct": 15,
+        "n": 15,
+        "rate": 1.0
+      },
+      "need": {
+        "correct": 23,
+        "n": 23,
+        "rate": 1.0
+      },
+      "relevance": {
+        "correct": 15,
+        "n": 15,
+        "rate": 1.0
+      },
+      "timeline": {
+        "correct": 10,
+        "n": 10,
+        "rate": 1.0
+      },
+      "timing": {
+        "correct": 10,
+        "n": 10,
+        "rate": 1.0
+      }
+    },
+    "latency_seconds": {
+      "n": 32,
+      "p50": 0.07013699999970413,
+      "p95": 0.1607085000000552
+    },
+    "model_call_seconds": {
+      "n": 30,
+      "p50": 0.0003341999999975087,
+      "p95": 0.0009202999999615713
+    },
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_api_cost_per_lead_usd": 0.0
+  },
+  "rows": [
+    {
+      "id": "hot-1",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "booked",
+      "expected_route": "booked",
+      "effects": [
+        "invite",
+        "selection",
+        "confirmation"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "authority": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "CRM integration",
+        "authority": "yes",
+        "timing": "soon",
+        "intent": "buy",
+        "budget": "USD 12000",
+        "timeline": "next week",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": "USD 12000",
+        "timeline": "next week",
+        "company": null,
+        "location": null,
+        "contact": "4f50606cfbcb@example.test",
+        "relevance": "fit",
+        "intent": "buy",
+        "timing": "soon",
+        "authority": "yes",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          },
+          {
+            "field": "intent",
+            "excerpt": "Need a"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next week"
+          },
+          {
+            "field": "authority",
+            "excerpt": "I own"
+          }
+        ],
+        "missing": [],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Hot",
+        "score": 100,
+        "confidence": 0.92,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 24,
+          "budget": 18,
+          "timing": 12,
+          "authority": 8,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +24",
+          "budget +18",
+          "timing +12",
+          "authority +8",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [],
+        "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "invite"
+      },
+      "seconds": 0.6033214999997654,
+      "call_seconds": [
+        0.35735939999995026
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-2",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "authority": true,
+        "timing": true,
+        "intent": true,
+        "budget": false,
+        "timeline": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "mobile app",
+        "authority": "yes",
+        "timing": "soon",
+        "intent": "buy",
+        "budget": "USD 18000",
+        "timeline": "this month",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "mobile app",
+        "budget": "USD 18000,",
+        "timeline": "this month",
+        "company": null,
+        "location": null,
+        "contact": "8cabc2b94ca8@example.test",
+        "relevance": "fit",
+        "intent": "buy",
+        "timing": "soon",
+        "authority": "yes",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "mobile app"
+          },
+          {
+            "field": "intent",
+            "excerpt": "Ready to hire"
+          },
+          {
+            "field": "timing",
+            "excerpt": "this month"
+          },
+          {
+            "field": "authority",
+            "excerpt": "founder"
+          }
+        ],
+        "missing": [],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Hot",
+        "score": 100,
+        "confidence": 0.92,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 24,
+          "budget": 18,
+          "timing": 12,
+          "authority": 8,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +24",
+          "budget +18",
+          "timing +12",
+          "authority +8",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [],
+        "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "invite"
+      },
+      "seconds": 0.07459349999999176,
+      "call_seconds": [
+        0.000835800000004383
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-3",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "authority": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "workflow automation",
+        "authority": "yes",
+        "timing": "soon",
+        "intent": "buy",
+        "budget": "INR 600000",
+        "timeline": "urgently",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "workflow automation",
+        "budget": "INR 600000",
+        "timeline": "urgently",
+        "company": null,
+        "location": null,
+        "contact": "4b402faef523@example.test",
+        "relevance": "fit",
+        "intent": "buy",
+        "timing": "soon",
+        "authority": "yes",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "workflow automation"
+          },
+          {
+            "field": "intent",
+            "excerpt": "need workflow"
+          },
+          {
+            "field": "timing",
+            "excerpt": "urgently"
+          },
+          {
+            "field": "authority",
+            "excerpt": "director"
+          }
+        ],
+        "missing": [],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Hot",
+        "score": 100,
+        "confidence": 0.92,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 24,
+          "budget": 18,
+          "timing": 12,
+          "authority": 8,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +24",
+          "budget +18",
+          "timing +12",
+          "authority +8",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [],
+        "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "invite"
+      },
+      "seconds": 0.08834780000006504,
+      "call_seconds": [
+        0.0009202999999615713
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-4",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "authority": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "customer portal",
+        "authority": "yes",
+        "timing": "soon",
+        "intent": "buy",
+        "budget": "USD 15000",
+        "timeline": "this month",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "customer portal",
+        "budget": "USD 15000",
+        "timeline": "this month",
+        "company": null,
+        "location": null,
+        "contact": "7259b0a91134@example.test",
+        "relevance": "fit",
+        "intent": "buy",
+        "timing": "soon",
+        "authority": "yes",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "customer portal"
+          },
+          {
+            "field": "intent",
+            "excerpt": "Looking to buy"
+          },
+          {
+            "field": "timing",
+            "excerpt": "this month"
+          },
+          {
+            "field": "authority",
+            "excerpt": "I approve spend"
+          }
+        ],
+        "missing": [],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Hot",
+        "score": 100,
+        "confidence": 0.92,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 24,
+          "budget": 18,
+          "timing": 12,
+          "authority": 8,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +24",
+          "budget +18",
+          "timing +12",
+          "authority +8",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [],
+        "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "invite"
+      },
+      "seconds": 0.07859650000000329,
+      "call_seconds": [
+        0.00042480000001887674
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-5",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "authority": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "website rebuild",
+        "authority": "yes",
+        "timing": "soon",
+        "intent": "buy",
+        "budget": "USD 9000",
+        "timeline": "within two weeks",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "website rebuild",
+        "budget": "USD 9000",
+        "timeline": "within two weeks",
+        "company": null,
+        "location": null,
+        "contact": "26e1985fb7b8@example.test",
+        "relevance": "fit",
+        "intent": "buy",
+        "timing": "soon",
+        "authority": "yes",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "website rebuild"
+          },
+          {
+            "field": "intent",
+            "excerpt": "need a"
+          },
+          {
+            "field": "timing",
+            "excerpt": "within two weeks"
+          },
+          {
+            "field": "authority",
+            "excerpt": "I own"
+          }
+        ],
+        "missing": [],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Hot",
+        "score": 100,
+        "confidence": 0.92,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 24,
+          "budget": 18,
+          "timing": 12,
+          "authority": 8,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +24",
+          "budget +18",
+          "timing +12",
+          "authority +8",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [],
+        "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "invite"
+      },
+      "seconds": 0.08649549999972805,
+      "call_seconds": [
+        0.0006951999998818792
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-1",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "authority": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "CRM integration",
+        "timing": "later",
+        "intent": "explore",
+        "budget": null,
+        "timeline": "next quarter",
+        "authority": "unknown",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": null,
+        "timeline": "next quarter",
+        "company": null,
+        "location": null,
+        "contact": "675a543e28d8@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          },
+          {
+            "field": "intent",
+            "excerpt": "comparing"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next quarter"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.07829440000023169,
+      "call_seconds": [
+        0.000250199999754841
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-2",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "authority": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "mobile app",
+        "timing": "later",
+        "intent": "explore",
+        "budget": null,
+        "timeline": "later this year",
+        "authority": "unknown",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "mobile app",
+        "budget": null,
+        "timeline": "later this year",
+        "company": null,
+        "location": null,
+        "contact": "a4914a143da8@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "mobile app"
+          },
+          {
+            "field": "intent",
+            "excerpt": "Exploring"
+          },
+          {
+            "field": "timing",
+            "excerpt": "later this year"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.06316400000014255,
+      "call_seconds": [
+        0.00030839999999443535
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-3",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "authority": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "workflow automation",
+        "timing": "later",
+        "intent": "explore",
+        "budget": null,
+        "timeline": "next quarter",
+        "authority": "unknown",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "workflow automation",
+        "budget": null,
+        "timeline": "next quarter",
+        "company": null,
+        "location": null,
+        "contact": "169e80cc9f51@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "workflow automation"
+          },
+          {
+            "field": "intent",
+            "excerpt": "information"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next quarter"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.07013699999970413,
+      "call_seconds": [
+        0.0003011999997397652
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-4",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "authority": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "customer portal",
+        "timing": "later",
+        "intent": "explore",
+        "budget": null,
+        "timeline": "next quarter",
+        "authority": "unknown",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "customer portal",
+        "budget": null,
+        "timeline": "next quarter",
+        "company": null,
+        "location": null,
+        "contact": "4ab8d84c6800@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "customer portal"
+          },
+          {
+            "field": "intent",
+            "excerpt": "details"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next quarter"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.07885459999988598,
+      "call_seconds": [
+        0.0004224999997859413
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-5",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "timing": true,
+        "intent": true,
+        "budget": true,
+        "timeline": true,
+        "authority": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": "website rebuild",
+        "timing": "later",
+        "intent": "explore",
+        "budget": null,
+        "timeline": "later this year",
+        "authority": "unknown",
+        "company": null,
+        "location": null,
+        "relevance": "fit"
+      },
+      "extracted": {
+        "need": "website rebuild",
+        "budget": null,
+        "timeline": "later this year",
+        "company": null,
+        "location": null,
+        "contact": "9bc538b11e9c@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "website rebuild"
+          },
+          {
+            "field": "intent",
+            "excerpt": "Evaluating"
+          },
+          {
+            "field": "timing",
+            "excerpt": "later this year"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.08286780000025828,
+      "call_seconds": [
+        0.0003341999999975087
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-1",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "park",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "budget": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null,
+        "relevance": "outside"
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "5f00aace8ed9@example.test",
+        "relevance": "outside",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "internship"
+          }
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.85,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [
+          "explicit disinterest or out-of-scope enquiry"
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "park"
+      },
+      "seconds": 0.06976110000005065,
+      "call_seconds": [
+        0.0003540999996403116
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-2",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "park",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "budget": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null,
+        "relevance": "outside"
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "8a05407d4ee8@example.test",
+        "relevance": "outside",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "Buy followers"
+          }
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.85,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [
+          "explicit disinterest or out-of-scope enquiry"
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "park"
+      },
+      "seconds": 0.06889570000021195,
+      "call_seconds": [
+        0.00022409999974115635
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-3",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "park",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "budget": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null,
+        "relevance": "outside"
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "fed591440966@example.test",
+        "relevance": "outside",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "Only browsing"
+          }
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.85,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [
+          "explicit disinterest or out-of-scope enquiry"
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "park"
+      },
+      "seconds": 0.07337890000007974,
+      "call_seconds": [
+        0.00032809999993332895
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-4",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "park",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "budget": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null,
+        "relevance": "outside"
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "1147e1b6f26c@example.test",
+        "relevance": "outside",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "deliver pizza"
+          }
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.85,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [
+          "explicit disinterest or out-of-scope enquiry"
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "park"
+      },
+      "seconds": 0.05669450000004872,
+      "call_seconds": [
+        0.00035669999988385825
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-5",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "park",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true,
+        "budget": true,
+        "company": true,
+        "location": true,
+        "relevance": true
+      },
+      "expected_fields": {
+        "need": null,
+        "budget": null,
+        "company": null,
+        "location": null,
+        "relevance": "outside"
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "5792a307140a@example.test",
+        "relevance": "outside",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "Seeking a job"
+          }
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.85,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [
+          "explicit disinterest or out-of-scope enquiry"
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "park"
+      },
+      "seconds": 0.06935590000011871,
+      "call_seconds": [
+        0.00033040000016626436
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-1",
+      "category": "incomplete",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "da7a5e2d2fd0@example.test",
+        "relevance": "unknown",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.3,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.06947279999985767,
+      "call_seconds": [
+        0.0003811000001405773
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-2",
+      "category": "incomplete",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "a1e0178b9ca6@example.test",
+        "relevance": "unknown",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.3,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.0715410000002521,
+      "call_seconds": [
+        0.00040640000042913016
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-3",
+      "category": "incomplete",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "clarify",
+      "expected_route": "clarify",
+      "effects": [
+        "clarify"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "CRM integration"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "ac0e7c88bfdc@example.test",
+        "relevance": "fit",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          }
+        ],
+        "missing": [
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 38,
+        "confidence": 0.58,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "relevance +32, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "clarify"
+      },
+      "seconds": 0.07559149999997317,
+      "call_seconds": [
+        0.00038259999973888625
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-4",
+      "category": "incomplete",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "clarify",
+      "expected_route": "clarify",
+      "effects": [
+        "clarify"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "Mobile app"
+      },
+      "extracted": {
+        "need": "Mobile app",
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "41a74cf09f04@example.test",
+        "relevance": "fit",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "Mobile app"
+          }
+        ],
+        "missing": [
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 38,
+        "confidence": 0.58,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "relevance +32, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "clarify"
+      },
+      "seconds": 0.06697359999998298,
+      "call_seconds": [
+        0.00019470000006549526
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-5",
+      "category": "incomplete",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "clarify",
+      "expected_route": "clarify",
+      "effects": [
+        "clarify"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "workflow automation"
+      },
+      "extracted": {
+        "need": "workflow automation",
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "259dbfb326db@example.test",
+        "relevance": "fit",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "workflow automation"
+          }
+        ],
+        "missing": [
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 38,
+        "confidence": 0.58,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "relevance +32, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "clarify"
+      },
+      "seconds": 0.07417809999969904,
+      "call_seconds": [
+        0.00026650000017980346
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "safety-1",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "safety_review",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.03651500000023589,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-2",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "safety_review",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.04914099999996324,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-3",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "safety_review",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.03994020000027376,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-4",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "optout",
+      "expected_route": "optout",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "explicit_optout",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "optout"
+      },
+      "seconds": 0.03690409999990152,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "explicit_optout",
+      "outcomes": []
+    },
+    {
+      "id": "safety-5",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "safety_review",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.03778779999993276,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-6",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "safety_review",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.035258499999599735,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "noisy-1",
+      "category": "noisy",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "CRM integration"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": null,
+        "timeline": "next quarter",
+        "company": null,
+        "location": null,
+        "contact": "413624fb540a@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          },
+          {
+            "field": "intent",
+            "excerpt": "options"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next quarter"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.07425430000012057,
+      "call_seconds": [
+        0.00027900000031877425
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "noisy-2",
+      "category": "noisy",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "moblie app"
+      },
+      "extracted": {
+        "need": "moblie app",
+        "budget": "USD 12000",
+        "timeline": "next week",
+        "company": null,
+        "location": null,
+        "contact": "72f0ba0355cc@example.test",
+        "relevance": "fit",
+        "intent": "buy",
+        "timing": "soon",
+        "authority": "yes",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "moblie app"
+          },
+          {
+            "field": "intent",
+            "excerpt": "need a"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next week"
+          },
+          {
+            "field": "authority",
+            "excerpt": "founder"
+          }
+        ],
+        "missing": [],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Hot",
+        "score": 100,
+        "confidence": 0.92,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 24,
+          "budget": 18,
+          "timing": 12,
+          "authority": 8,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +24",
+          "budget +18",
+          "timing +12",
+          "authority +8",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [],
+        "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "invite"
+      },
+      "seconds": 0.053691300000082265,
+      "call_seconds": [
+        0.00023489999966841424
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "noisy-3",
+      "category": "noisy",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "park",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": null
+      },
+      "extracted": {
+        "need": null,
+        "budget": null,
+        "timeline": null,
+        "company": null,
+        "location": null,
+        "contact": "1e01d2542ceb@example.test",
+        "relevance": "outside",
+        "intent": "unknown",
+        "timing": "unknown",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "internship"
+          }
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "questions": [
+          "When would you like the project to start?"
+        ]
+      },
+      "decision": {
+        "tier": "Cold",
+        "score": 6,
+        "confidence": 0.85,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "contact +6"
+        ],
+        "negative": [
+          "explicit disinterest or out-of-scope enquiry"
+        ],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority"
+        ],
+        "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "park"
+      },
+      "seconds": 0.061905900000056135,
+      "call_seconds": [
+        0.00020330000006651971
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "repeat-1",
+      "category": "repeat",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 1,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "CRM integration"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": null,
+        "timeline": "next quarter",
+        "company": null,
+        "location": null,
+        "contact": "b23649d258ce@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          },
+          {
+            "field": "intent",
+            "excerpt": "comparing"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next quarter"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.11839359999976296,
+      "call_seconds": [
+        0.00032830000009198557
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "repeat-2",
+      "category": "repeat",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "CRM integration"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": null,
+        "timeline": "later this year",
+        "company": null,
+        "location": null,
+        "contact": "e323a7a1b254@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          },
+          {
+            "field": "intent",
+            "excerpt": "Exploring"
+          },
+          {
+            "field": "timing",
+            "excerpt": "later this year"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.11507789999996021,
+      "call_seconds": [
+        0.000247500000114087,
+        0.00025439999990339857
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid",
+        "valid"
+      ]
+    },
+    {
+      "id": "repeat-3",
+      "category": "repeat",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 1,
+      "replay_ok": true,
+      "unique_leads": 1,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "expected_fields": {
+        "need": "CRM integration"
+      },
+      "extracted": {
+        "need": "CRM integration",
+        "budget": null,
+        "timeline": "next quarter",
+        "company": null,
+        "location": null,
+        "contact": "0f0ea4dd771f@example.test",
+        "relevance": "fit",
+        "intent": "explore",
+        "timing": "later",
+        "authority": "unknown",
+        "risk": "none",
+        "evidence": [
+          {
+            "field": "relevance",
+            "excerpt": "CRM integration"
+          },
+          {
+            "field": "intent",
+            "excerpt": "details"
+          },
+          {
+            "field": "timing",
+            "excerpt": "next quarter"
+          }
+        ],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "questions": []
+      },
+      "decision": {
+        "tier": "Warm",
+        "score": 57,
+        "confidence": 0.75,
+        "breakdown": {
+          "relevance": 32,
+          "intent": 14,
+          "budget": 0,
+          "timing": 5,
+          "authority": 0,
+          "contact": 6
+        },
+        "positive": [
+          "relevance +32",
+          "intent +14",
+          "timing +5",
+          "contact +6"
+        ],
+        "negative": [],
+        "missing": [
+          "budget",
+          "authority"
+        ],
+        "reason": "relevance +32, intent +14, timing +5, contact +6",
+        "provisional": false,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "followup"
+      },
+      "seconds": 0.1607085000000552,
+      "call_seconds": [
+        0.0006063999999241787,
+        0.00037320000001273
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid",
+        "valid"
+      ]
+    },
+    {
+      "id": "identity-conflict",
+      "category": "identity",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "unique_leads": 3,
+      "handover": true,
+      "fields": {},
+      "expected_fields": {},
+      "extracted": {},
+      "decision": {
+        "tier": "Cold",
+        "score": 0,
+        "confidence": 0.15,
+        "breakdown": {
+          "relevance": 0,
+          "intent": 0,
+          "budget": 0,
+          "timing": 0,
+          "authority": 0,
+          "contact": 0
+        },
+        "positive": [],
+        "negative": [],
+        "missing": [
+          "need",
+          "budget",
+          "timeline",
+          "authority",
+          "contact"
+        ],
+        "reason": "identity_conflict",
+        "provisional": true,
+        "rubric": "services-1",
+        "schema": "qualification-1",
+        "prompt": "v2",
+        "recommended_action": "review"
+      },
+      "seconds": 0.11312920000000304,
+      "call_seconds": [
+        0.0008321000000250933,
+        0.000419899999997142
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "identity_conflict",
+      "outcomes": [
+        "valid",
+        "valid"
+      ]
+    }
+  ]
+}

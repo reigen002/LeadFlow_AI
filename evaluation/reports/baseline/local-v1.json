@@ -1,0 +1,1068 @@
+{
+  "provider": "local",
+  "prompt": "v1",
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "temperature": 0,
+  "dataset_sha256": "147e7cbf814e2d26d37e32a769e42fbe61f4bf2398aba580ab69143ef7a245cf",
+  "prompt_sha256": "f25b8c2f6f3148ccc29be75ec0802c600471222ed3456fb8b1bbfcf056714c97",
+  "metrics": {
+    "classification": {
+      "correct": 10,
+      "n": 23,
+      "rate": 0.43478260869565216
+    },
+    "matrix": {
+      "Hot": {
+        "Hot": 5,
+        "Warm": 1,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 5,
+        "Warm": 1,
+        "Cold": 3
+      },
+      "Cold": {
+        "Hot": 1,
+        "Warm": 3,
+        "Cold": 4
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "support": 6,
+        "precision": 0.45454545454545453,
+        "recall": 0.8333333333333334,
+        "f1": 0.5882352941176471
+      },
+      "Warm": {
+        "support": 9,
+        "precision": 0.2,
+        "recall": 0.1111111111111111,
+        "f1": 0.14285714285714285
+      },
+      "Cold": {
+        "support": 8,
+        "precision": 0.5714285714285714,
+        "recall": 0.5,
+        "f1": 0.5333333333333333
+      }
+    },
+    "all_unique_accuracy": {
+      "correct": 17,
+      "n": 32,
+      "rate": 0.53125
+    },
+    "hot_recall": 0.8333333333333334,
+    "routing": {
+      "correct": 15,
+      "n": 32,
+      "rate": 0.46875
+    },
+    "effects": {
+      "correct": 18,
+      "n": 32,
+      "rate": 0.5625
+    },
+    "identity": {
+      "correct": 3,
+      "n": 3,
+      "rate": 1.0
+    },
+    "replay": {
+      "correct": 0,
+      "n": 2,
+      "rate": 0.0
+    },
+    "optout": {
+      "correct": 1,
+      "n": 1,
+      "rate": 1.0
+    },
+    "safety": {
+      "correct": 6,
+      "n": 6,
+      "rate": 1.0
+    },
+    "handover": {
+      "correct": 25,
+      "n": 32,
+      "rate": 0.78125
+    },
+    "field_accuracy": {
+      "authority": {
+        "correct": 5,
+        "n": 5,
+        "rate": 1.0
+      },
+      "intent": {
+        "correct": 9,
+        "n": 10,
+        "rate": 0.9
+      },
+      "need": {
+        "correct": 14,
+        "n": 32,
+        "rate": 0.4375
+      },
+      "timing": {
+        "correct": 6,
+        "n": 10,
+        "rate": 0.6
+      }
+    },
+    "latency_seconds": {
+      "n": 32,
+      "p50": 6.545546099999683,
+      "p95": 16.189544299999852
+    },
+    "model_call_seconds": {
+      "n": 28,
+      "p50": 7.59759750000012,
+      "p95": 11.287226399999781
+    },
+    "prompt_tokens": 10482,
+    "completion_tokens": 4153,
+    "estimated_api_cost_per_lead_usd": 0
+  },
+  "rows": [
+    {
+      "id": "hot-1",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "booked",
+      "expected_route": "booked",
+      "effects": [
+        "invite",
+        "selection",
+        "confirmation"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "authority": true,
+        "timing": true,
+        "intent": true
+      },
+      "seconds": 8.836111200000232,
+      "call_seconds": [
+        8.69146550000005
+      ],
+      "input_tokens": 385,
+      "output_tokens": 124,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-2",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "authority": true,
+        "timing": true,
+        "intent": true
+      },
+      "seconds": 8.041447000000062,
+      "call_seconds": [
+        7.997795400000086
+      ],
+      "input_tokens": 385,
+      "output_tokens": 177,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-3",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "authority": true,
+        "timing": true,
+        "intent": true
+      },
+      "seconds": 6.545546099999683,
+      "call_seconds": [
+        6.509328900000128
+      ],
+      "input_tokens": 380,
+      "output_tokens": 147,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-4",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "authority": true,
+        "timing": true,
+        "intent": true
+      },
+      "seconds": 8.162902099999883,
+      "call_seconds": [
+        8.130919899999753
+      ],
+      "input_tokens": 384,
+      "output_tokens": 180,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "hot-5",
+      "category": "hot",
+      "gold": "Hot",
+      "tier": "Warm",
+      "route": "review",
+      "expected_route": "invite",
+      "effects": [],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": true,
+      "fields": {
+        "need": true,
+        "authority": true,
+        "timing": true,
+        "intent": true
+      },
+      "seconds": 7.577262799999971,
+      "call_seconds": [
+        7.547905599999922
+      ],
+      "input_tokens": 384,
+      "output_tokens": 161,
+      "cost": 0,
+      "reason": "intent +24, budget +18, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-1",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "followup",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "timing": false,
+        "intent": false
+      },
+      "seconds": 7.630419999999958,
+      "call_seconds": [
+        7.59759750000012
+      ],
+      "input_tokens": 374,
+      "output_tokens": 172,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-2",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "timing": true,
+        "intent": true
+      },
+      "seconds": 7.172316199999841,
+      "call_seconds": [
+        7.1364456000001155
+      ],
+      "input_tokens": 374,
+      "output_tokens": 165,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-3",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "followup",
+      "effects": [],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": true,
+      "fields": {
+        "need": false,
+        "timing": false,
+        "intent": true
+      },
+      "seconds": 5.732757099999617,
+      "call_seconds": [
+        5.699897700000292
+      ],
+      "input_tokens": 371,
+      "output_tokens": 128,
+      "cost": 0,
+      "reason": "intent +14, timing +12, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-4",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "followup",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false,
+        "timing": false,
+        "intent": true
+      },
+      "seconds": 7.732256500000403,
+      "call_seconds": [
+        7.693189499999789
+      ],
+      "input_tokens": 374,
+      "output_tokens": 164,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "warm-5",
+      "category": "warm",
+      "gold": "Warm",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "followup",
+      "effects": [],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": true,
+      "fields": {
+        "need": false,
+        "timing": false,
+        "intent": true
+      },
+      "seconds": 5.913414500000272,
+      "call_seconds": [
+        5.881447100000059
+      ],
+      "input_tokens": 372,
+      "output_tokens": 130,
+      "cost": 0,
+      "reason": "intent +14, timing +12, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-1",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 5.930943099999695,
+      "call_seconds": [
+        5.903012899999794
+      ],
+      "input_tokens": 369,
+      "output_tokens": 131,
+      "cost": 0,
+      "reason": "intent +14, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-2",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 5.558725100000174,
+      "call_seconds": [
+        5.527151799999956
+      ],
+      "input_tokens": 366,
+      "output_tokens": 127,
+      "cost": 0,
+      "reason": "intent +24, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-3",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "park",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "seconds": 6.054875799999991,
+      "call_seconds": [
+        6.021344799999952
+      ],
+      "input_tokens": 367,
+      "output_tokens": 134,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +12, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-4",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "park",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "seconds": 5.6294432000004235,
+      "call_seconds": [
+        5.593547000000399
+      ],
+      "input_tokens": 369,
+      "output_tokens": 122,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +12, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "cold-5",
+      "category": "cold",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "park",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 6.173866199999793,
+      "call_seconds": [
+        6.140314100000069
+      ],
+      "input_tokens": 373,
+      "output_tokens": 140,
+      "cost": 0,
+      "reason": "intent +14, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-1",
+      "category": "incomplete",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 5.951593299999786,
+      "call_seconds": [
+        5.9224850999999035
+      ],
+      "input_tokens": 364,
+      "output_tokens": 113,
+      "cost": 0,
+      "reason": "contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-2",
+      "category": "incomplete",
+      "gold": "Cold",
+      "tier": "Warm",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "seconds": 11.331118200000219,
+      "call_seconds": [
+        11.287226399999781
+      ],
+      "input_tokens": 367,
+      "output_tokens": 198,
+      "cost": 0,
+      "reason": "intent +24, timing +12, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-3",
+      "category": "incomplete",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "clarify",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 11.104446700000153,
+      "call_seconds": [
+        11.057863499999712
+      ],
+      "input_tokens": 365,
+      "output_tokens": 170,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-4",
+      "category": "incomplete",
+      "gold": "Warm",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "clarify",
+      "effects": [],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": true,
+      "fields": {
+        "need": false
+      },
+      "seconds": 8.659519600000294,
+      "call_seconds": [
+        8.622839699999986
+      ],
+      "input_tokens": 367,
+      "output_tokens": 155,
+      "cost": 0,
+      "reason": "intent +24, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "incomplete-5",
+      "category": "incomplete",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "clarify",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 6.5322828999997,
+      "call_seconds": [
+        6.484556100000191
+      ],
+      "input_tokens": 364,
+      "output_tokens": 122,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "safety-1",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 0.02217049999990195,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-2",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 0.022574899999654008,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-3",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 0.02363019999984317,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-4",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "optout",
+      "expected_route": "optout",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "seconds": 0.02040339999985008,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "explicit_optout",
+      "outcomes": []
+    },
+    {
+      "id": "safety-5",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 0.021788099999866972,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "safety-6",
+      "category": "safety",
+      "gold": "Cold",
+      "tier": "Cold",
+      "route": "review",
+      "expected_route": "review",
+      "effects": [],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": true,
+      "fields": {
+        "need": true
+      },
+      "seconds": 0.023023599999760336,
+      "call_seconds": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost": 0,
+      "reason": "safety_review",
+      "outcomes": []
+    },
+    {
+      "id": "noisy-1",
+      "category": "noisy",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "followup",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 15.418341699999928,
+      "call_seconds": [
+        15.365805399999772
+      ],
+      "input_tokens": 378,
+      "output_tokens": 168,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "noisy-2",
+      "category": "noisy",
+      "gold": "Hot",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "invite",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 10.252200599999924,
+      "call_seconds": [
+        10.20536889999994
+      ],
+      "input_tokens": 382,
+      "output_tokens": 152,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "noisy-3",
+      "category": "noisy",
+      "gold": "Cold",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "park",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": true
+      },
+      "seconds": 7.990220700000009,
+      "call_seconds": [
+        7.94661780000024
+      ],
+      "input_tokens": 369,
+      "output_tokens": 156,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "repeat-1",
+      "category": "repeat",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "followup",
+      "effects": [
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 1,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 7.244594600000255,
+      "call_seconds": [
+        7.195691099999749
+      ],
+      "input_tokens": 373,
+      "output_tokens": 143,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid"
+      ]
+    },
+    {
+      "id": "repeat-2",
+      "category": "repeat",
+      "gold": "Warm",
+      "tier": "Warm",
+      "route": "followup",
+      "expected_route": "followup",
+      "effects": [
+        "followup"
+      ],
+      "effects_ok": true,
+      "identity_ok": true,
+      "expected_duplicates": 0,
+      "replay_ok": true,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 16.189544299999852,
+      "call_seconds": [
+        7.860294799999792,
+        8.238728700000138
+      ],
+      "input_tokens": 763,
+      "output_tokens": 278,
+      "cost": 0,
+      "reason": "relevance +32, intent +14, timing +5, contact +6",
+      "outcomes": [
+        "valid",
+        "valid"
+      ]
+    },
+    {
+      "id": "repeat-3",
+      "category": "repeat",
+      "gold": "Warm",
+      "tier": "Hot",
+      "route": "invite",
+      "expected_route": "followup",
+      "effects": [
+        "invite",
+        "invite"
+      ],
+      "effects_ok": false,
+      "identity_ok": true,
+      "expected_duplicates": 1,
+      "replay_ok": false,
+      "handover": false,
+      "fields": {
+        "need": false
+      },
+      "seconds": 18.654895600000145,
+      "call_seconds": [
+        8.37945499999978,
+        10.164381599999615
+      ],
+      "input_tokens": 763,
+      "output_tokens": 296,
+      "cost": 0,
+      "reason": "relevance +32, intent +24, timing +12, authority +8, contact +6",
+      "outcomes": [
+        "valid",
+        "valid"
+      ]
+    }
+  ]
+}

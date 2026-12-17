@@ -7,7 +7,7 @@ from sqlalchemy.exc import OperationalError
 from app import calendar, crm
 from app.config import Settings
 from app.db import Database
-from app.domain import ROUTE_STATE, route, score, service_name
+from app.domain import ROUTE_STATE, route, score, service_name, enforce_outreach_constraints
 from app.qualification import Offline, PermanentError, Qualification, StructuredChat, qualify
 
 
@@ -77,6 +77,7 @@ class Workflow:
         clarified = bool(tx.one("SELECT id FROM outbox WHERE lead=? AND kind='clarify' AND status='sent'",lead))
         d = score(q,has_contact,self.s,repaired=repaired)
         action = route(q,d,has_contact,expired,clarified)
+        action = enforce_outreach_constraints(q,d,action,json.loads(event["payload"])["message"],self.s)
         if expired and d["tier"]=="Hot":
             d.update(tier="Warm",score=min(d["score"],self.s.hot-1),reason="Clarification expired with unresolved evidence")
             action = "review"
@@ -100,7 +101,10 @@ class Workflow:
             if tx.one("SELECT id FROM outbox WHERE lead=? AND kind='followup' AND status='sent'",lead):
                 crm.transition(tx,lead,"FOLLOW_UP_SENT","previous_campaign_delivery",corr,now)
             else:
-                send("followup",f"Thanks for your enquiry about {service_name(q.need)}. Would you like to discuss the project with our team?")
+                topic = service_name(q.need)
+                if topic=="technology project":
+                    topic = service_name(json.loads(event["payload"])["message"])
+                send("followup",f"Thanks for your enquiry about {topic}. Would you like to discuss the project with our team?")
         elif action=="clarify":
             send("clarify","When would you like to start, and do you have a budget range in mind?")
             crm.transition(tx,lead,ROUTE_STATE[action],"missing_commercial_details",corr,now)

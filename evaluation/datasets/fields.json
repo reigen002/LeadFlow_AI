@@ -1,0 +1,107 @@
+{
+  "hot-1": {
+    "budget": "USD 12000",
+    "timeline": "next week",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "hot-2": {
+    "budget": "USD 18000",
+    "timeline": "this month",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "hot-3": {
+    "budget": "INR 600000",
+    "timeline": "urgently",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "hot-4": {
+    "budget": "USD 15000",
+    "timeline": "this month",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "hot-5": {
+    "budget": "USD 9000",
+    "timeline": "within two weeks",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "warm-1": {
+    "budget": null,
+    "timeline": "next quarter",
+    "authority": "unknown",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "warm-2": {
+    "budget": null,
+    "timeline": "later this year",
+    "authority": "unknown",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "warm-3": {
+    "budget": null,
+    "timeline": "next quarter",
+    "authority": "unknown",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "warm-4": {
+    "budget": null,
+    "timeline": "next quarter",
+    "authority": "unknown",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "warm-5": {
+    "budget": null,
+    "timeline": "later this year",
+    "authority": "unknown",
+    "company": null,
+    "location": null,
+    "relevance": "fit"
+  },
+  "cold-1": {
+    "budget": null,
+    "company": null,
+    "location": null,
+    "relevance": "outside"
+  },
+  "cold-2": {
+    "budget": null,
+    "company": null,
+    "location": null,
+    "relevance": "outside"
+  },
+  "cold-3": {
+    "budget": null,
+    "company": null,
+    "location": null,
+    "relevance": "outside"
+  },
+  "cold-4": {
+    "budget": null,
+    "company": null,
+    "location": null,
+    "relevance": "outside"
+  },
+  "cold-5": {
+    "budget": null,
+    "company": null,
+    "location": null,
+    "relevance": "outside"
+  }
+}
