@@ -27,12 +27,12 @@ Checked against sections 4–8 of the original Prewise DOCX (SHA-256 `d5e85705f1
 | Diagram, prompt pack and rubric | PASS | The documents map exercised event/worker/dispatch paths to code. Prompts and the canonical schema are versioned. The local wire representation is documented. |
 | Mini PRD and reflection | PASS | Product metrics specify denominators. The reflection compares measured throughput proxies and classification trade-offs with the production work still needed. No revenue uplift is claimed. |
 | Dashboard and 3–5 minute video | PASS | Actual browser interactions were recorded. The 4:08 MP4 contains H.264 video and AAC synthesized narration. The console reads stored records and measured reports. |
-| README, reproducibility and CI | PASS | Native setup, a clean exported source tree, the TypeScript build, Compose migrations/API/worker and local pytest were exercised. The offline GitHub Actions workflow is supplied. A hosted run requires a published repository. |
+| README, reproducibility and CI | PASS | Native setup, a clean exported source tree, the TypeScript build, Compose migrations/API/worker and local pytest were exercised. Hosted results are available in the [offline workflow run history](https://github.com/reigen002/LeadFlow_AI/actions/workflows/offline.yml). |
 | Individual explanation and AI disclosure | PARTIAL | Codex's contribution is documented. The candidate's personal review and validation fields intentionally await Panshul's own account. Interview notes include three questions at each milestone. |
 | Meaningful commits | PASS | Local history separates planning/frozen labels, implementation, evaluation, console and documentation. |
-| Public repository, video URL and application submission | FAIL (pending authorization) | The repository and video exist locally. The requested external publication, upload and submission require candidate authorization. |
+| Public repository, video URL and application submission | PARTIAL | The [public repository](https://github.com/reigen002/LeadFlow_AI) includes the [4:08 demo recording](https://github.com/reigen002/LeadFlow_AI/blob/main/docs/leadflow-demo.mp4). Application submission remains pending. |
 
-The local engineering deliverables and external submission have different completion conditions. The published repository URL, submitted video link, candidate sign-off and personal walkthrough remain open.
+The candidate still needs to complete the personal validation disclosure and submit the links to Prewise.
 
 ## Verification record
 
