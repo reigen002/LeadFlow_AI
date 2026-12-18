@@ -4,6 +4,8 @@ A local operations console for a small technology-services sales desk. Instagram
 
 Prewise AI Engineer (AI Workflows) assessment · Panshul Pratik Sarma · GitHub `reigen002`
 
+On 51 frozen synthetic scenarios, the evidence-first prompt classified 37 of 41 ordinary leads correctly, captured 10 of 11 Hot leads and selected the expected route in 41 of 51 scenarios. Both prompt variants ran on the same local Qwen weights. The report includes per-case failures and the effect of requiring corroborated service fit before awarding Hot. [Evaluation report](docs/evaluation-report.md)
+
 ## Run the console
 
 Install Docker Compose and uv. From the repository root run:

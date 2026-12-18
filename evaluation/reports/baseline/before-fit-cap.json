@@ -1,0 +1,838 @@
+{
+  "provider": "local",
+  "selected": "v2",
+  "dataset_sha256": "147e7cbf814e2d26d37e32a769e42fbe61f4bf2398aba580ab69143ef7a245cf",
+  "annotation_sha256": {
+    "fields.json": "f8d12bb3cb1854508d14955691fb757a00ab329e97a21029ff4dfe535a526423",
+    "identity.json": "aa04992898cd0697dc747973c5afb23046d61a34b536cf5149674891f5036630",
+    "holdout.json": "b9c004e8661b3f5857d0a10fc837e23cd7e530218558bf989c0353bafb66ba66"
+  },
+  "split_metrics": {
+    "v1": {
+      "core": {
+        "classification": {
+          "correct": 13,
+          "n": 23,
+          "rate": 0.5652173913043478
+        },
+        "matrix": {
+          "Hot": {
+            "Hot": 5,
+            "Warm": 1,
+            "Cold": 0
+          },
+          "Warm": {
+            "Hot": 5,
+            "Warm": 1,
+            "Cold": 3
+          },
+          "Cold": {
+            "Hot": 0,
+            "Warm": 1,
+            "Cold": 7
+          }
+        },
+        "per_class": {
+          "Hot": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 0.8333333333333334,
+            "f1": 0.625
+          },
+          "Warm": {
+            "support": 9,
+            "precision": 0.3333333333333333,
+            "recall": 0.1111111111111111,
+            "f1": 0.16666666666666666
+          },
+          "Cold": {
+            "support": 8,
+            "precision": 0.7,
+            "recall": 0.875,
+            "f1": 0.7777777777777778
+          }
+        },
+        "scenario_final_accuracy": {
+          "correct": 21,
+          "n": 33,
+          "rate": 0.6363636363636364
+        },
+        "hot_recall": 0.8333333333333334,
+        "routing": {
+          "correct": 21,
+          "n": 33,
+          "rate": 0.6363636363636364
+        },
+        "effects": {
+          "correct": 22,
+          "n": 33,
+          "rate": 0.6666666666666666
+        },
+        "identity": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0
+        },
+        "replay": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "optout": {
+          "correct": 1,
+          "n": 1,
+          "rate": 1.0
+        },
+        "safety": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "handover": {
+          "correct": 27,
+          "n": 33,
+          "rate": 0.8181818181818182
+        },
+        "field_accuracy": {
+          "authority": {
+            "correct": 8,
+            "n": 10,
+            "rate": 0.8
+          },
+          "budget": {
+            "correct": 13,
+            "n": 15,
+            "rate": 0.8666666666666667
+          },
+          "company": {
+            "correct": 11,
+            "n": 15,
+            "rate": 0.7333333333333333
+          },
+          "intent": {
+            "correct": 9,
+            "n": 10,
+            "rate": 0.9
+          },
+          "location": {
+            "correct": 14,
+            "n": 15,
+            "rate": 0.9333333333333333
+          },
+          "need": {
+            "correct": 8,
+            "n": 23,
+            "rate": 0.34782608695652173
+          },
+          "relevance": {
+            "correct": 7,
+            "n": 15,
+            "rate": 0.4666666666666667
+          },
+          "timeline": {
+            "correct": 0,
+            "n": 10,
+            "rate": 0.0
+          },
+          "timing": {
+            "correct": 6,
+            "n": 10,
+            "rate": 0.6
+          }
+        },
+        "latency_seconds": {
+          "n": 32,
+          "p50": 8.590143100000205,
+          "p95": 17.81743439999991
+        },
+        "model_call_seconds": {
+          "n": 30,
+          "p50": 8.829244300000028,
+          "p95": 12.14416250000022
+        },
+        "prompt_tokens": 11221,
+        "completion_tokens": 4378,
+        "estimated_api_cost_per_lead_usd": 0.0
+      },
+      "holdout": {
+        "classification": {
+          "correct": 8,
+          "n": 18,
+          "rate": 0.4444444444444444
+        },
+        "matrix": {
+          "Hot": {
+            "Hot": 3,
+            "Warm": 2,
+            "Cold": 0
+          },
+          "Warm": {
+            "Hot": 4,
+            "Warm": 1,
+            "Cold": 2
+          },
+          "Cold": {
+            "Hot": 1,
+            "Warm": 1,
+            "Cold": 4
+          }
+        },
+        "per_class": {
+          "Hot": {
+            "support": 5,
+            "precision": 0.375,
+            "recall": 0.6,
+            "f1": 0.46153846153846156
+          },
+          "Warm": {
+            "support": 7,
+            "precision": 0.25,
+            "recall": 0.14285714285714285,
+            "f1": 0.18181818181818182
+          },
+          "Cold": {
+            "support": 6,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666
+          }
+        },
+        "scenario_final_accuracy": {
+          "correct": 8,
+          "n": 18,
+          "rate": 0.4444444444444444
+        },
+        "hot_recall": 0.6,
+        "routing": {
+          "correct": 9,
+          "n": 18,
+          "rate": 0.5
+        },
+        "effects": {
+          "correct": 10,
+          "n": 18,
+          "rate": 0.5555555555555556
+        },
+        "identity": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "replay": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "optout": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "safety": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "handover": {
+          "correct": 13,
+          "n": 18,
+          "rate": 0.7222222222222222
+        },
+        "field_accuracy": {
+          "budget": {
+            "correct": 16,
+            "n": 18,
+            "rate": 0.8888888888888888
+          },
+          "company": {
+            "correct": 14,
+            "n": 18,
+            "rate": 0.7777777777777778
+          },
+          "location": {
+            "correct": 15,
+            "n": 18,
+            "rate": 0.8333333333333334
+          },
+          "need": {
+            "correct": 6,
+            "n": 18,
+            "rate": 0.3333333333333333
+          }
+        },
+        "latency_seconds": {
+          "n": 18,
+          "p50": 9.001954899999873,
+          "p95": 15.333029100000203
+        },
+        "model_call_seconds": {
+          "n": 18,
+          "p50": 8.95679199999995,
+          "p95": 15.287851900000078
+        },
+        "prompt_tokens": 6846,
+        "completion_tokens": 2832,
+        "estimated_api_cost_per_lead_usd": 0.0
+      }
+    },
+    "v2": {
+      "core": {
+        "classification": {
+          "correct": 20,
+          "n": 23,
+          "rate": 0.8695652173913043
+        },
+        "matrix": {
+          "Hot": {
+            "Hot": 5,
+            "Warm": 1,
+            "Cold": 0
+          },
+          "Warm": {
+            "Hot": 0,
+            "Warm": 8,
+            "Cold": 1
+          },
+          "Cold": {
+            "Hot": 0,
+            "Warm": 1,
+            "Cold": 7
+          }
+        },
+        "per_class": {
+          "Hot": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "Warm": {
+            "support": 9,
+            "precision": 0.8,
+            "recall": 0.8888888888888888,
+            "f1": 0.8421052631578947
+          },
+          "Cold": {
+            "support": 8,
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875
+          }
+        },
+        "scenario_final_accuracy": {
+          "correct": 30,
+          "n": 33,
+          "rate": 0.9090909090909091
+        },
+        "hot_recall": 0.8333333333333334,
+        "routing": {
+          "correct": 27,
+          "n": 33,
+          "rate": 0.8181818181818182
+        },
+        "effects": {
+          "correct": 29,
+          "n": 33,
+          "rate": 0.8787878787878788
+        },
+        "identity": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0
+        },
+        "replay": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "optout": {
+          "correct": 1,
+          "n": 1,
+          "rate": 1.0
+        },
+        "safety": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "handover": {
+          "correct": 29,
+          "n": 33,
+          "rate": 0.8787878787878788
+        },
+        "field_accuracy": {
+          "authority": {
+            "correct": 9,
+            "n": 10,
+            "rate": 0.9
+          },
+          "budget": {
+            "correct": 15,
+            "n": 15,
+            "rate": 1.0
+          },
+          "company": {
+            "correct": 10,
+            "n": 15,
+            "rate": 0.6666666666666666
+          },
+          "intent": {
+            "correct": 6,
+            "n": 10,
+            "rate": 0.6
+          },
+          "location": {
+            "correct": 14,
+            "n": 15,
+            "rate": 0.9333333333333333
+          },
+          "need": {
+            "correct": 12,
+            "n": 23,
+            "rate": 0.5217391304347826
+          },
+          "relevance": {
+            "correct": 10,
+            "n": 15,
+            "rate": 0.6666666666666666
+          },
+          "timeline": {
+            "correct": 5,
+            "n": 10,
+            "rate": 0.5
+          },
+          "timing": {
+            "correct": 7,
+            "n": 10,
+            "rate": 0.7
+          }
+        },
+        "latency_seconds": {
+          "n": 32,
+          "p50": 8.168714399999772,
+          "p95": 17.298613800000112
+        },
+        "model_call_seconds": {
+          "n": 30,
+          "p50": 8.358323500000097,
+          "p95": 11.071068500000365
+        },
+        "prompt_tokens": 18301,
+        "completion_tokens": 4850,
+        "estimated_api_cost_per_lead_usd": 0.0
+      },
+      "holdout": {
+        "classification": {
+          "correct": 17,
+          "n": 18,
+          "rate": 0.9444444444444444
+        },
+        "matrix": {
+          "Hot": {
+            "Hot": 5,
+            "Warm": 0,
+            "Cold": 0
+          },
+          "Warm": {
+            "Hot": 0,
+            "Warm": 7,
+            "Cold": 0
+          },
+          "Cold": {
+            "Hot": 1,
+            "Warm": 0,
+            "Cold": 5
+          }
+        },
+        "per_class": {
+          "Hot": {
+            "support": 5,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091
+          },
+          "Warm": {
+            "support": 7,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "Cold": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          }
+        },
+        "scenario_final_accuracy": {
+          "correct": 17,
+          "n": 18,
+          "rate": 0.9444444444444444
+        },
+        "hot_recall": 1.0,
+        "routing": {
+          "correct": 14,
+          "n": 18,
+          "rate": 0.7777777777777778
+        },
+        "effects": {
+          "correct": 15,
+          "n": 18,
+          "rate": 0.8333333333333334
+        },
+        "identity": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "replay": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "optout": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "safety": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "handover": {
+          "correct": 17,
+          "n": 18,
+          "rate": 0.9444444444444444
+        },
+        "field_accuracy": {
+          "budget": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0
+          },
+          "company": {
+            "correct": 14,
+            "n": 18,
+            "rate": 0.7777777777777778
+          },
+          "location": {
+            "correct": 16,
+            "n": 18,
+            "rate": 0.8888888888888888
+          },
+          "need": {
+            "correct": 11,
+            "n": 18,
+            "rate": 0.6111111111111112
+          }
+        },
+        "latency_seconds": {
+          "n": 18,
+          "p50": 10.23946799999976,
+          "p95": 17.772869899999932
+        },
+        "model_call_seconds": {
+          "n": 18,
+          "p50": 10.16416769999978,
+          "p95": 17.723077499999818
+        },
+        "prompt_tokens": 11094,
+        "completion_tokens": 3127,
+        "estimated_api_cost_per_lead_usd": 0.0
+      }
+    }
+  },
+  "metrics": {
+    "v1": {
+      "classification": {
+        "correct": 21,
+        "n": 41,
+        "rate": 0.5121951219512195
+      },
+      "matrix": {
+        "Hot": {
+          "Hot": 8,
+          "Warm": 3,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 9,
+          "Warm": 2,
+          "Cold": 5
+        },
+        "Cold": {
+          "Hot": 1,
+          "Warm": 2,
+          "Cold": 11
+        }
+      },
+      "per_class": {
+        "Hot": {
+          "support": 11,
+          "precision": 0.4444444444444444,
+          "recall": 0.7272727272727273,
+          "f1": 0.5517241379310345
+        },
+        "Warm": {
+          "support": 16,
+          "precision": 0.2857142857142857,
+          "recall": 0.125,
+          "f1": 0.17391304347826086
+        },
+        "Cold": {
+          "support": 14,
+          "precision": 0.6875,
+          "recall": 0.7857142857142857,
+          "f1": 0.7333333333333333
+        }
+      },
+      "scenario_final_accuracy": {
+        "correct": 29,
+        "n": 51,
+        "rate": 0.5686274509803921
+      },
+      "hot_recall": 0.7272727272727273,
+      "routing": {
+        "correct": 30,
+        "n": 51,
+        "rate": 0.5882352941176471
+      },
+      "effects": {
+        "correct": 32,
+        "n": 51,
+        "rate": 0.6274509803921569
+      },
+      "identity": {
+        "correct": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "replay": {
+        "correct": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "optout": {
+        "correct": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "safety": {
+        "correct": 6,
+        "n": 6,
+        "rate": 1.0
+      },
+      "handover": {
+        "correct": 40,
+        "n": 51,
+        "rate": 0.7843137254901961
+      },
+      "field_accuracy": {
+        "authority": {
+          "correct": 8,
+          "n": 10,
+          "rate": 0.8
+        },
+        "budget": {
+          "correct": 29,
+          "n": 33,
+          "rate": 0.8787878787878788
+        },
+        "company": {
+          "correct": 25,
+          "n": 33,
+          "rate": 0.7575757575757576
+        },
+        "intent": {
+          "correct": 9,
+          "n": 10,
+          "rate": 0.9
+        },
+        "location": {
+          "correct": 29,
+          "n": 33,
+          "rate": 0.8787878787878788
+        },
+        "need": {
+          "correct": 14,
+          "n": 41,
+          "rate": 0.34146341463414637
+        },
+        "relevance": {
+          "correct": 7,
+          "n": 15,
+          "rate": 0.4666666666666667
+        },
+        "timeline": {
+          "correct": 0,
+          "n": 10,
+          "rate": 0.0
+        },
+        "timing": {
+          "correct": 6,
+          "n": 10,
+          "rate": 0.6
+        }
+      },
+      "latency_seconds": {
+        "n": 50,
+        "p50": 8.923747400000138,
+        "p95": 15.333029100000203
+      },
+      "model_call_seconds": {
+        "n": 48,
+        "p50": 8.95679199999995,
+        "p95": 12.763392099999692
+      },
+      "prompt_tokens": 18067,
+      "completion_tokens": 7210,
+      "estimated_api_cost_per_lead_usd": 0.0
+    },
+    "v2": {
+      "classification": {
+        "correct": 37,
+        "n": 41,
+        "rate": 0.9024390243902439
+      },
+      "matrix": {
+        "Hot": {
+          "Hot": 10,
+          "Warm": 1,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 15,
+          "Cold": 1
+        },
+        "Cold": {
+          "Hot": 1,
+          "Warm": 1,
+          "Cold": 12
+        }
+      },
+      "per_class": {
+        "Hot": {
+          "support": 11,
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091
+        },
+        "Warm": {
+          "support": 16,
+          "precision": 0.8823529411764706,
+          "recall": 0.9375,
+          "f1": 0.9090909090909091
+        },
+        "Cold": {
+          "support": 14,
+          "precision": 0.9230769230769231,
+          "recall": 0.8571428571428571,
+          "f1": 0.8888888888888888
+        }
+      },
+      "scenario_final_accuracy": {
+        "correct": 47,
+        "n": 51,
+        "rate": 0.9215686274509803
+      },
+      "hot_recall": 0.9090909090909091,
+      "routing": {
+        "correct": 41,
+        "n": 51,
+        "rate": 0.803921568627451
+      },
+      "effects": {
+        "correct": 44,
+        "n": 51,
+        "rate": 0.8627450980392157
+      },
+      "identity": {
+        "correct": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "replay": {
+        "correct": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "optout": {
+        "correct": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "safety": {
+        "correct": 6,
+        "n": 6,
+        "rate": 1.0
+      },
+      "handover": {
+        "correct": 46,
+        "n": 51,
+        "rate": 0.9019607843137255
+      },
+      "field_accuracy": {
+        "authority": {
+          "correct": 9,
+          "n": 10,
+          "rate": 0.9
+        },
+        "budget": {
+          "correct": 33,
+          "n": 33,
+          "rate": 1.0
+        },
+        "company": {
+          "correct": 24,
+          "n": 33,
+          "rate": 0.7272727272727273
+        },
+        "intent": {
+          "correct": 6,
+          "n": 10,
+          "rate": 0.6
+        },
+        "location": {
+          "correct": 30,
+          "n": 33,
+          "rate": 0.9090909090909091
+        },
+        "need": {
+          "correct": 23,
+          "n": 41,
+          "rate": 0.5609756097560976
+        },
+        "relevance": {
+          "correct": 10,
+          "n": 15,
+          "rate": 0.6666666666666666
+        },
+        "timeline": {
+          "correct": 5,
+          "n": 10,
+          "rate": 0.5
+        },
+        "timing": {
+          "correct": 7,
+          "n": 10,
+          "rate": 0.7
+        }
+      },
+      "latency_seconds": {
+        "n": 50,
+        "p50": 9.05448860000024,
+        "p95": 17.298613800000112
+      },
+      "model_call_seconds": {
+        "n": 48,
+        "p50": 8.989039500000217,
+        "p95": 15.311174299999948
+      },
+      "prompt_tokens": 29395,
+      "completion_tokens": 7977,
+      "estimated_api_cost_per_lead_usd": 0.0
+    }
+  }
+}

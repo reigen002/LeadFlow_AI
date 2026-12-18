@@ -154,13 +154,13 @@
     },
     "latency_seconds": {
       "n": 32,
-      "p50": 0.07013699999970413,
-      "p95": 0.1607085000000552
+      "p50": 0.059192499999880965,
+      "p95": 0.1554308000004312
     },
     "model_call_seconds": {
       "n": 30,
-      "p50": 0.0003341999999975087,
-      "p95": 0.0009202999999615713
+      "p50": 0.0002778999996735365,
+      "p95": 0.0005986000005577807
     },
     "prompt_tokens": 0,
     "completion_tokens": 0,
@@ -264,14 +264,14 @@
         "missing": [],
         "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "invite"
       },
-      "seconds": 0.6033214999997654,
+      "seconds": 0.21016529999997147,
       "call_seconds": [
-        0.35735939999995026
+        0.0019519999996191473
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -376,14 +376,14 @@
         "missing": [],
         "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "invite"
       },
-      "seconds": 0.07459349999999176,
+      "seconds": 0.07053089999953954,
       "call_seconds": [
-        0.000835800000004383
+        0.0004314999996495317
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -488,14 +488,14 @@
         "missing": [],
         "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "invite"
       },
-      "seconds": 0.08834780000006504,
+      "seconds": 0.07494199999928242,
       "call_seconds": [
-        0.0009202999999615713
+        0.0005986000005577807
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -600,14 +600,14 @@
         "missing": [],
         "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "invite"
       },
-      "seconds": 0.07859650000000329,
+      "seconds": 0.061666300000069896,
       "call_seconds": [
-        0.00042480000001887674
+        0.0005887999996048165
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -712,14 +712,14 @@
         "missing": [],
         "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "invite"
       },
-      "seconds": 0.08649549999972805,
+      "seconds": 0.07095750000007683,
       "call_seconds": [
-        0.0006951999998818792
+        0.0005632000002151472
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -824,14 +824,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.07829440000023169,
+      "seconds": 0.061409699999785516,
       "call_seconds": [
-        0.000250199999754841
+        0.0003083000001424807
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -936,14 +936,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.06316400000014255,
+      "seconds": 0.03798549999919487,
       "call_seconds": [
-        0.00030839999999443535
+        0.0002074999993055826
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1048,14 +1048,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.07013699999970413,
+      "seconds": 0.05996950000007928,
       "call_seconds": [
-        0.0003011999997397652
+        0.00024159999975381652
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1160,14 +1160,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.07885459999988598,
+      "seconds": 0.04148839999925258,
       "call_seconds": [
-        0.0004224999997859413
+        0.00018180000006395858
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1272,14 +1272,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.08286780000025828,
+      "seconds": 0.06754020000062155,
       "call_seconds": [
-        0.0003341999999975087
+        0.00035570000000006985
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1371,14 +1371,14 @@
         ],
         "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "park"
       },
-      "seconds": 0.06976110000005065,
+      "seconds": 0.04163079999943875,
       "call_seconds": [
-        0.0003540999996403116
+        0.00019150000025547342
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1470,14 +1470,14 @@
         ],
         "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "park"
       },
-      "seconds": 0.06889570000021195,
+      "seconds": 0.0551792000005662,
       "call_seconds": [
-        0.00022409999974115635
+        0.0002213000007031951
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1569,14 +1569,14 @@
         ],
         "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "park"
       },
-      "seconds": 0.07337890000007974,
+      "seconds": 0.06732899999951769,
       "call_seconds": [
-        0.00032809999993332895
+        0.0003470999999990454
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1668,14 +1668,14 @@
         ],
         "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "park"
       },
-      "seconds": 0.05669450000004872,
+      "seconds": 0.06602189999921393,
       "call_seconds": [
-        0.00035669999988385825
+        0.0002982000005431473
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1767,14 +1767,14 @@
         ],
         "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "park"
       },
-      "seconds": 0.06935590000011871,
+      "seconds": 0.056936099999802536,
       "call_seconds": [
-        0.00033040000016626436
+        0.00024159999975381652
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1851,14 +1851,14 @@
         ],
         "reason": "contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.06947279999985767,
+      "seconds": 0.059192499999880965,
       "call_seconds": [
-        0.0003811000001405773
+        0.0003650999997262261
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -1935,14 +1935,14 @@
         ],
         "reason": "contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.0715410000002521,
+      "seconds": 0.06118499999956839,
       "call_seconds": [
-        0.00040640000042913016
+        0.000342100000125356
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2025,14 +2025,14 @@
         ],
         "reason": "relevance +32, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "clarify"
       },
-      "seconds": 0.07559149999997317,
+      "seconds": 0.03635519999988901,
       "call_seconds": [
-        0.00038259999973888625
+        0.00018000000000029104
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2115,14 +2115,14 @@
         ],
         "reason": "relevance +32, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "clarify"
       },
-      "seconds": 0.06697359999998298,
+      "seconds": 0.038083600000391016,
       "call_seconds": [
-        0.00019470000006549526
+        0.00025430000005144393
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2205,14 +2205,14 @@
         ],
         "reason": "relevance +32, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "clarify"
       },
-      "seconds": 0.07417809999969904,
+      "seconds": 0.036391599999660684,
       "call_seconds": [
-        0.00026650000017980346
+        0.00018110000019078143
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2266,12 +2266,12 @@
         ],
         "reason": "safety_review",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.03651500000023589,
+      "seconds": 0.01928189999944152,
       "call_seconds": [],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2323,12 +2323,12 @@
         ],
         "reason": "safety_review",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.04914099999996324,
+      "seconds": 0.018291899999894667,
       "call_seconds": [],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2380,12 +2380,12 @@
         ],
         "reason": "safety_review",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.03994020000027376,
+      "seconds": 0.017692299999907846,
       "call_seconds": [],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2437,12 +2437,12 @@
         ],
         "reason": "explicit_optout",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "optout"
       },
-      "seconds": 0.03690409999990152,
+      "seconds": 0.03829140000016196,
       "call_seconds": [],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2494,12 +2494,12 @@
         ],
         "reason": "safety_review",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.03778779999993276,
+      "seconds": 0.04060959999969782,
       "call_seconds": [],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2551,12 +2551,12 @@
         ],
         "reason": "safety_review",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.035258499999599735,
+      "seconds": 0.03830019999986689,
       "call_seconds": [],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2643,14 +2643,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.07425430000012057,
+      "seconds": 0.06746909999947093,
       "call_seconds": [
-        0.00027900000031877425
+        0.00036610000006476184
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2739,14 +2739,14 @@
         "missing": [],
         "reason": "relevance +32, intent +24, budget +18, timing +12, authority +8, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "invite"
       },
-      "seconds": 0.053691300000082265,
+      "seconds": 0.06853290000071866,
       "call_seconds": [
-        0.00023489999966841424
+        0.00035490000027493807
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2830,14 +2830,14 @@
         ],
         "reason": "Explicit disinterest or out-of-scope enquiry caps the score.",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "park"
       },
-      "seconds": 0.061905900000056135,
+      "seconds": 0.05656120000003284,
       "call_seconds": [
-        0.00020330000006651971
+        0.0002573000001575565
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -2926,14 +2926,14 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.11839359999976296,
+      "seconds": 0.11629249999987223,
       "call_seconds": [
-        0.00032830000009198557
+        0.0002241000001959037
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -3022,15 +3022,15 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.11507789999996021,
+      "seconds": 0.09878260000004957,
       "call_seconds": [
-        0.000247500000114087,
-        0.00025439999990339857
+        0.00023839999994379468,
+        0.0002886000002035871
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -3120,15 +3120,15 @@
         ],
         "reason": "relevance +32, intent +14, timing +5, contact +6",
         "provisional": false,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "followup"
       },
-      "seconds": 0.1607085000000552,
+      "seconds": 0.1554308000004312,
       "call_seconds": [
-        0.0006063999999241787,
-        0.00037320000001273
+        0.0003759000001082313,
+        0.0002778999996735365
       ],
       "input_tokens": 0,
       "output_tokens": 0,
@@ -3179,15 +3179,15 @@
         ],
         "reason": "identity_conflict",
         "provisional": true,
-        "rubric": "services-1",
+        "rubric": "services-2",
         "schema": "qualification-1",
         "prompt": "v2",
         "recommended_action": "review"
       },
-      "seconds": 0.11312920000000304,
+      "seconds": 0.11930879999999888,
       "call_seconds": [
-        0.0008321000000250933,
-        0.000419899999997142
+        0.00024089999988063937,
+        0.00023990000045159832
       ],
       "input_tokens": 0,
       "output_tokens": 0,

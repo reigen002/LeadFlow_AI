@@ -4,6 +4,8 @@ A services desk needs to distinguish an actual buying project from a casual enqu
 
 A Hot decision also requires a fit label and a supported service in the message, extracted need or relevance evidence. Without that corroboration, version 2 caps the total at one point below Hot. This protects limited consultation capacity when unrelated buying signals look strong. The cap keeps unfamiliar services visible for review.
 
+An inbound message establishes engagement. Contactability points require a usable return channel, and repeated enquiries add no engagement points.
+
 | Dimension | Points | Evidence and treatment |
 |---|---:|---|
 | Service relevance | 32 | Known fit with an excerpt earns 32. Outside or unknown earns 0. Explicitly outside caps the total below Warm. |
