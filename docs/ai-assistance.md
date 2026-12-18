@@ -11,4 +11,4 @@ Panshul should record only work actually performed personally.
 - Changes made after independent review and why: ______
 - Remaining limitations the candidate verified and can explain: ______
 
-The repository includes the locally prepared demo video. The candidate should review the narration and evidence, complete the personal validation fields above and approve the final application submission.
+The candidate should review the locally prepared recording and evidence, complete the personal validation fields above and approve the final application submission.
